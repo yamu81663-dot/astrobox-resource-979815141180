@@ -85,6 +85,11 @@
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "1.0.65",
+      "strategy": "prompt",
+      "reason": "修复了“更多”界面无法退出的问题，请尽快更新此版本"
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
