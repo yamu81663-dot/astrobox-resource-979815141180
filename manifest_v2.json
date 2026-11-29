@@ -31,10 +31,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "1.0.63",
-      "file_name": "downloads/9注册桌面R63.bin",
-      "versionCode": 65599,
+      "version": "1.0.65",
+      "file_name": "downloads/9注册桌面R65.bin",
+      "versionCode": 65601,
       "updatelogs": [
+        {
+          "version": "1.0.65",
+          "content": "修复了已知问题，建议已安装1.0.63版本的用户尽快更新"
+        },
         {
           "version": "1.0.63",
           "content": "优化了使用体验"
@@ -46,10 +50,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.0.63",
-      "file_name": "downloads/10注册桌面R63.bin",
-      "versionCode": 65599,
+      "version": "1.0.65",
+      "file_name": "downloads/10注册桌面R65.bin",
+      "versionCode": 65601,
       "updatelogs": [
+        {
+          "version": "1.0.65",
+          "content": "修复了已知问题，建议已安装1.0.63版本的用户尽快更新"
+        },
         {
           "version": "1.0.63",
           "content": "优化了使用体验"
@@ -61,10 +69,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.63",
-      "file_name": "downloads/10注册桌面R63.bin",
-      "versionCode": 65599,
+      "version": "1.0.65",
+      "file_name": "downloads/9注册桌面R65.bin",
+      "versionCode": 65601,
       "updatelogs": [
+        {
+          "version": "1.0.65",
+          "content": "修复了已知问题，建议已安装1.0.63版本的用户尽快更新"
+        },
         {
           "version": "1.0.1",
           "content": "增加了更多固件版本的支持"
