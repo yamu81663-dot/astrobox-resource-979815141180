@@ -31,10 +31,14 @@
   ],
   "downloads": {
     "xmb9": {
-      "version": "1.0.1",
-      "file_name": "downloads/9双列视图.bin",
-      "versionCode": 65537,
+      "version": "1.0.63",
+      "file_name": "downloads/9注册桌面R63.bin",
+      "versionCode": 65599,
       "updatelogs": [
+        {
+          "version": "1.0.63",
+          "content": "优化了使用体验"
+        },
         {
           "version": "1.0.1",
           "content": "增加了更多固件版本的支持"
@@ -42,10 +46,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.0.1",
-      "file_name": "downloads/10双列视图.bin",
-      "versionCode": 65537,
+      "version": "1.0.63",
+      "file_name": "downloads/10注册桌面R63.bin",
+      "versionCode": 65599,
       "updatelogs": [
+        {
+          "version": "1.0.63",
+          "content": "优化了使用体验"
+        },
         {
           "version": "1.0.1",
           "content": "增加了更多固件版本的支持"
@@ -53,9 +61,9 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.1",
-      "file_name": "downloads/10双列视图.bin",
-      "versionCode": 65537,
+      "version": "1.0.63",
+      "file_name": "downloads/10注册桌面R63.bin",
+      "versionCode": 65599,
       "updatelogs": [
         {
           "version": "1.0.1",
