@@ -69,9 +69,9 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.0.65",
-      "file_name": "downloads/9注册桌面R65.bin",
-      "versionCode": 65601,
+      "version": "1.0.66",
+      "file_name": "downloads/10注册桌面R65-xmb10nfc.bin",
+      "versionCode": 65602,
       "updatelogs": [
         {
           "version": "1.0.65",
@@ -86,9 +86,9 @@
   },
   "ext": {
     "forceUpdate": {
-      "version": "1.0.65",
+      "version": "1.0.66",
       "strategy": "prompt",
-      "reason": "修复了“更多”界面无法退出的问题，请尽快更新此版本"
+      "reason": "小米手环10NFC的包体上传有误，请尽快更新"
     },
     "enableAstroBoxCreatorFeatures": true
   }
